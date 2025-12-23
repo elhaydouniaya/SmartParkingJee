@@ -1,0 +1,62 @@
+<div class="reservation-container">
+    <div class="header-section">
+        <button class="btn-back" routerLink="/">
+            <svg xmlns="http://www.w3.org/2000/svg" height="20" viewBox="0 -960 960 960" width="20" fill="currentColor">
+                <path d="M400-80 0-480l400-400 71 71-329 329 329 329-71 71Z" />
+            </svg>
+            Back to List
+        </button>
+        <h1>RESERVE YOUR SPOT</h1>
+    </div>
+
+    <div class="content-grid">
+        <div class="spot-details" *ngIf="spot">
+            <div class="detail-card">
+                <h3>Spot Information</h3>
+                <div class="detail-row">
+                    <span class="label">Name</span>
+                    <span class="value">{{ spot.name }}</span>
+                </div>
+                <div class="detail-row">
+                    <span class="label">Location</span>
+                    <span class="value">{{ spot.location }}</span>
+                </div>
+                <div class="detail-row">
+                    <span class="label">Price</span>
+                    <span class="value">{{ spot.pricePerHour | currency }}/hr</span>
+                </div>
+                <div class="detail-row">
+                    <span class="label">Status</span>
+                    <span class="value status-badge available">Available</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="form-section">
+            <form (ngSubmit)="onSubmit()" #reservationForm="ngForm" class="reservation-form">
+                <div class="form-group">
+                    <label for="licensePlate">License Plate</label>
+                    <input type="text" id="licensePlate" name="licensePlate" [(ngModel)]="reservation.licensePlate"
+                        required placeholder="ABC-1234">
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="startTime">Start Time</label>
+                        <input type="datetime-local" id="startTime" name="startTime" [(ngModel)]="reservation.startTime"
+                            required>
+                    </div>
+                    <div class="form-group">
+                        <label for="endTime">End Time</label>
+                        <input type="datetime-local" id="endTime" name="endTime" [(ngModel)]="reservation.endTime"
+                            required>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary" [disabled]="!reservationForm.form.valid">
+                    CONFIRM RESERVATION
+                </button>
+            </form>
+        </div>
+    </div>
+</div>

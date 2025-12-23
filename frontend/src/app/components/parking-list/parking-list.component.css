@@ -1,0 +1,139 @@
+.table-card {
+  background: var(--card-bg);
+  border-radius: 16px;
+  box-shadow: var(--shadow-lg);
+  border: 1px solid var(--border-color);
+  overflow: hidden;
+}
+
+.table-header {
+  padding: 24px 32px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.table-header h2 {
+  margin: 0;
+  font-size: 1.1rem;
+  letter-spacing: 1px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.parking-col {
+  font-weight: 700;
+  color: var(--accent-primary);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.slots-count {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  opacity: 0.8;
+}
+
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.modern-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.modern-table th {
+  padding: 16px 32px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  border-bottom: 2px solid var(--bg-color);
+}
+
+.modern-table td {
+  padding: 20px 32px;
+  font-size: 0.9rem;
+  color: var(--text-primary);
+  border-bottom: 1px solid var(--bg-color);
+  vertical-align: middle;
+}
+
+.modern-table tr:hover {
+  background-color: #f8fafc;
+}
+
+.id-col {
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.spot-name {
+  display: block;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+
+.price-col {
+  font-weight: 500;
+}
+
+
+.action-col {
+  display: flex;
+  gap: 12px;
+}
+
+.btn {
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s;
+  text-transform: uppercase;
+}
+
+.status-badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.status-badge.available {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.status-badge.occupied {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+.status-badge.reserved {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.btn-reserve {
+  background-color: var(--accent-primary);
+  color: white;
+}
+
+.btn-reserve:hover {
+  background-color: #2563eb;
+  box-shadow: 0 0 10px rgba(37, 99, 235, 0.3);
+}
+
+.btn-disabled {
+  background-color: #e2e8f0;
+  color: #94a3b8;
+  cursor: not-allowed;
+}
